@@ -1,0 +1,57 @@
+
+
+
+% -how much energy per pulse must be produced in the IR wavelength by the Pre amp and Amp. 
+% -show what the minimim beam size must be to avoid laser induced damage
+
+\section*{Background and Context}
+
+Laser based inertial confinement fusion (ICF) has shown immense promise in recent years, with the National Ignition Facility (NIF) at Lawrence Livermore having achieved energy gain multipliers of greater than 4\cite{AchievingScience}. These technologies center around using high energy pulsed lasers, concentrated on fuel pellet targets, resulting in a high pressure and high temperature local environment where the Lawson Criterion is far exceeded, yielding a net energy gain.\\
+
+The laser beams delivered to the pellet require immense energies, unachievable using the state of the art continuous beam systems, with pulsed systems used instead. These systems use arrays of Pulsed Amplifier Modules to ramp up input beam energies (with gains spanning several orders of magnitude), taking relatively low energy beams and amplifying them to the required sub-MJ energy ranges.\\
+
+The below is a brief exercise intended to provide an intuition as to the effects of the Pre-Amplifier 2 and Amplifier gains highlighted in figure \ref{fig: ICF_beam_stages} have on the laser energy delivered to the target. The system to modeled involves delivering 1 MJ of Ultraviolet (UV) Radiation to a target via 100 Infrared Radiation (IR) beams using non-linear crystals with an efficiency of 50\% to convert from IR to UV. 
+The beam diameter must also be carefully controlled such that the beams energy surface density does not damage any of the laser subcomponents, with an associated threshold of 5J/cm$^2$.
+
+
+
+\section*{Technical Discussion}
+
+The target requires a total of 1 MJ of ultraviolet (UV) radiation delivered to it via 100 lasers, meaning each laser would be expected to output 10 kJ of UV. 
+Assuming that the IR to UV conversion efficiency is about 50\%, we can then deduce that 20 kJ output is expected of the main amplifier (per beam). 
+For a main amplifier gain of 2000, this means only 10 J of energy per beam must be delivered to the main amplifier from the pre-amplifier (again, per beam).
+Considering the pre-amplifier gain to be 500, we can then deduce that 0.02 J per beam must be delivered to the pre-amplifier.\\
+
+\begin{table}[!htb]
+\centering
+\caption{Beam energies required for 100 lasers to deliver 1 MJ of UV to the target given the setup in figure \ref{fig: ICF_beam_stages}, for which the minimum beam area's and diameters are then calculated using the 5 J/cm$^2$ criterion for each stage.  }
+\label{tab: diameter}
+\begin{tabular}{c c c c}
+\toprule
+\textbf{Beam Stages} & \textbf{Beam Energies} & \textbf{Min. Beam Area} & \textbf{Min. Beam Diameter} \\
+ & \textbf{[J]} & \textbf{[cm$^2$]} & \textbf{[cm]} \\
+\midrule
+Input Beam & 0.02 & 0.004 & 0.071 \\
+Pre-Amplifier 2 & 10 & 2 & 1.596 \\
+Amplifier & 20000 & 4000 & 71.365 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+Assuming a circular beam, with a top-hat shaped profile, and a criterion dictating a maximum beam energy surface density of 5 J/cm$^2$, we can then divide the beam energies through by the maximum beam energy densities for the minimum beam surface areas, as shown in table \ref{tab: diameter}. The beam diameter for each stage was then calculated using the following equation:
+
+$$d=2\sqrt{\dfrac{\text{area}}{\pi}}$$
+
+
+
+
+
+
+\section*{Conclusion}
+The beam energies at every laser stage, as well as the associated minimum beam diameters were estimated using simple order of magnitude calculations, involving assuming a top-hat shaped, circular beam, and found to range from laser energies of 0.02-20,000 Joules and beam diameters of 0.071 to 71.3 cm.\\
+
+
+\textbf{Word Count (excluding figures, captions, and references):} <500
+
+

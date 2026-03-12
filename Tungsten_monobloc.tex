@@ -1,0 +1,75 @@
+
+\section*{Background / Context}
+
+The temperature gradients present in magnetic confinement fusion devices are expected to be among the most extreme engineered environments. Plasma temperatures may exceed 100 million °C, while superconducting magnets located only a few metres away must be maintained at cryogenic temperatures. The plasma-facing components (PFCs), particularly the divertor modules, are therefore subjected to the most severe operating conditions within the reactor. These components must withstand steady-state heat fluxes of up to 20 MW m$^{-2}$, in addition to sputtering erosion, neutron irradiation, and repeated thermal cycling.\\
+
+
+
+To manage these conditions, efficient active heat removal systems are essential in order to prevent localised melting and maintain the structural integrity and geometry of plasma-facing components. Without adequate cooling, heat accumulation could lead to deformation, buckling, or catastrophic failure of the first wall. Current design concepts typically employ drilled tungsten monoblocks as the plasma-facing material. Tungsten is favoured due to its extremely high melting temperature and strong resistance to sputtering erosion. However, tungsten is intrinsically brittle, which makes it unsuitable for carrying pressurised coolant \cite{Hirai2025DiffusionApplications}.\\
+
+
+
+To overcome this limitation, copper alloys such as CuCrZr are used as coolant pipes inserted into the tungsten monoblocks. Copper alloys possess excellent thermal conductivity, good mechanical strength, and sufficient ductility for use in pressurised cooling systems. In this configuration, CuCrZr tubing is bonded to the interior surfaces of drilled tungsten blocks, creating an integrated cooling structure capable of efficiently removing heat from the plasma-facing surface while maintaining mechanical reliability under extreme operating conditions.
+
+\section*{Technical Discussion}
+
+Diffusion bonding is a solid-state joining process in which metallurgical bonds are formed through atomic interdiffusion across contacting surfaces. Unlike conventional fusion welding, the materials remain below their melting temperatures, which allows components composed of dissimilar metals to be joined while avoiding large solidification defects. This capability makes diffusion bonding particularly attractive for joining tungsten and copper alloys in fusion divertor components. However, several materials and processing considerations must be addressed before the technique can be reliably applied.\\
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.5\linewidth]{Figures/Adam_Cretton_WTaV_FeCr.png}
+    \caption{Micrograph of a diffusion bond interface between Fe-10Cr (left) and a WTaV high entropy alloy (right) displaying extensive porosity on the region adjacent to the WTaV interface. Two distinct intermetallic layers have formed across the bonding surface, and cracked extensively \cite{ADAMCRETTON2023ExploringAlloys}. }
+    \label{fig: kirkendall porosity}
+\end{figure}
+
+
+One important factor is the relative diffusion rate of the two materials. Diffusivity depends strongly on atomic size, crystal structure, and temperature. When the diffusion rates of two bonded metals differ significantly, vacancies may accumulate on the side of the interface corresponding to the slower diffusing species. These vacancies can coalesce into voids or pores near the bond interface, which may act as crack initiation sites and reduce the mechanical integrity of the joint. An example of such behaviour is shown in Figure \ref{fig: kirkendall porosity}, where a diffusion bond between Fe-10Cr and a WTaV high-entropy alloy exhibits substantial porosity adjacent to the slower diffusing material.\\
+
+
+
+
+Another critical issue is the formation of intermetallic compounds. When dissimilar metals interdiffuse at elevated temperatures, chemical reactions can occur that produce intermetallic phases. These compounds are often brittle and therefore susceptible to cracking when subjected to mechanical or thermal stresses. The presence of brittle intermetallic layers at the bond interface can significantly weaken the joint, as cracks initiated within these layers may propagate rapidly through the interface.\\
+
+
+
+Geometric considerations also influence the success of diffusion bonding. Effective bonding requires intimate contact between the two mating surfaces so that atomic diffusion can occur across the interface. Surface roughness, poor flatness, or contamination may prevent complete contact and lead to unbonded regions. These defects reduce both the mechanical strength and the thermal conductivity of the joint. As a result, diffusion bonding is generally most effective for relatively flat and carefully prepared surfaces.\\
+
+
+
+The application of pressure during bonding is also essential. Pressure helps eliminate microscopic surface asperities and ensures full interfacial contact between the components. In simple cases, this pressure may be applied through uniaxial loading systems. However, more advanced techniques are often employed for complex geometries. Hot isostatic pressing (HIP) and hot radial pressing (HRP) apply pressure isotropically using high-pressure inert gas within a sealed pressure vessel. Components are typically enclosed within a sacrificial container and then subjected to elevated temperature and pressure, enabling uniform consolidation across the entire bonding interface, as illustrated in Figure \ref{fig: HIP_diff}.\\
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.5\linewidth]{Figures/HIP_diffusion_bond.png}
+    \caption{Schematic describing the diffusion bonding of Ti and Fe via a hot isostatic pressing process wherein heat and pressure are applied isotropically along the components exterior surfaces \cite{Gu2023MolecularProcess}.}
+    \label{fig: HIP_diff}
+\end{figure}
+
+
+A final consideration is the mismatch in coefficients of thermal expansion (CTE) between bonded materials. When components experience thermal cycling during operation, differences in expansion and contraction rates can introduce substantial residual stresses at the bond interface. If these stresses exceed the bond strength, interfacial delamination may occur. This issue is particularly important for fusion components that experience repeated thermal loading during reactor operation.
+
+
+
+\section*{Specific Challenges and Open Questions}
+
+The joining of tungsten and CuCrZr alloys presents several additional challenges arising from their differing thermo-physical properties. Tungsten possesses an extremely high melting temperature and relatively slow diffusion kinetics, whereas copper alloys diffuse more readily but are susceptible to microstructural degradation at elevated temperatures. In particular, CuCrZr experiences precipitate coarsening and associated mechanical weakening at temperatures above approximately 600\,°C. Consequently, selecting a suitable bonding temperature requires balancing the need to promote sufficient tungsten interdiffusion while avoiding degradation of the CuCrZr microstructure. Heating and cooling rates must also be carefully controlled to minimise thermal stresses that could cause decohesion at the bond interface.\\
+
+Industrial manufacturing solutions have been developed to address these constraints. The Italian fusion research organisation ENEA, which holds the ITER manufacturing tender for tungsten--copper components, has qualified a fabrication route based on hot radial pressing (see Figure \ref{fig: ENEA}). In this process, the interior surfaces of tungsten monoblocks are first plated with a thin copper interlayer. This copper layer is bonded to the tungsten at relatively high temperature to promote interdiffusion. Although the resulting copper microstructure is relatively coarse and mechanically weak, it serves as a use interlayer. CuCrZr tubing is subsequently inserted into the monoblock cavity and bonded to the copper interlayer at lower temperature using hot radial pressing. Because the copper-CuCrZr bond forms at reduced temperature, the CuCrZr retains its desirable mechanical properties while still achieving strong thermal and mechanical contact.\\
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.5\linewidth]{Figures/ENEA_prototype.png}
+    \caption{ENEA W-CuCrZr prototype piping-First wall target \cite{Durocher2013TechnologicalActivity}.}
+    \label{fig: ENEA}
+\end{figure}
+
+Despite these advances, several uncertainties remain. The long-term behaviour of these joints under neutron irradiation is not yet fully understood, as no existing facility can reproduce the neutron fluxes expected in an operational fusion reactor. In addition, the response of such bonded structures to plasma disruptions and transient thermal loads remains an important topic for further investigation.\\
+
+\section*{Conclusions / Key Messages}
+
+Diffusion bonding provides a viable method for joining tungsten plasma-facing components to CuCrZr coolant tubing in fusion divertor systems. By enabling solid-state bonding between dissimilar materials, the technique allows designers to combine the exceptional high-temperature stability and erosion resistance of tungsten with the excellent thermal conductivity and mechanical reliability of copper alloys.\\
+
+Current manufacturing approaches mitigate many of the challenges associated with this material combination through the use of copper interlayers and staged bonding processes such as hot radial pressing. These techniques allow bonding to occur at temperatures that promote sufficient diffusion while preserving the microstructural integrity of the CuCrZr alloy. Prototype components have demonstrated promising thermal performance under high heat flux testing. However, further research is required to understand the long-term reliability of these joints under neutron irradiation and extreme transient thermal loading conditions. Addressing these uncertainties will be essential for validating the use of tungsten-copper joints in future fusion power plants.\\
+
+\noindent\textbf{Word Count (excluding figures, captions, and references):} <1200
+

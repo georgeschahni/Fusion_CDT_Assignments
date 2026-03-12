@@ -1,0 +1,244 @@
+\documentclass[9pt]{article}
+\usepackage{graphicx} % Required for inserting images and the \scalebox
+\usepackage[bookmarks, hidelinks]{hyperref} % This is for making clickable links and making them red
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath} % amsmath helps with maths
+% \usepackage{placeins} % Solely for floatbarrier, I don't think I use any other functions it has
+\usepackage[table,xcdraw]{xcolor} % This is for highlighting, for some reason removing xcolor makes it underline instead?
+\usepackage{ulem} % Lets you put strikethroughs in
+\usepackage[labelfont=bf]{caption} % Makes it so that the "Figure" and "Table" things in the caption are automatically -- PURELY AESTHETIC
+\usepackage{lipsum} % For gibberish text 
+\usepackage{bm} % Lets me make maths bold
+\usepackage{multicol} % So that I can setup the TOC in one col
+\usepackage{afterpage} % Allows you to control page breaking
+\usepackage{tocloft}   % Better control of table of contents layout
+\usepackage{subcaption}
+\usepackage{booktabs} %for nice table control
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{placeins}
+% Makes the bibliography more compact
+\usepackage{lineno} % for adding line numbers
+\usepackage{textcomp} % for using \textdegree
+\usepackage[none]{hyphenat}
+
+
+\immediate\write18{texcount -inc -sum -merge main.tex > output.txt}
+\newcommand{\wordcount}{\input{output.txt}}
+
+
+\usepackage{etoolbox}
+\apptocmd{\thebibliography}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}{}{}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage[utf8]{inputenc} % Required for inputting international characters
+\usepackage[T1]{fontenc} % Output font encoding for international characters
+\usepackage{fouriernc} % Use the New Century Schoolbook font
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\definecolor{darkolivegreen}{RGB}{53, 104, 84}
+\definecolor{azure}{rgb}{0.0, 0.5, 1.0}
+
+\usepackage{titlesec}
+
+\titleformat{\section}{\color{darkolivegreen}\normalfont\Large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\color{darkolivegreen}\normalfont\large\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\color{darkolivegreen}\normalfont\normalsize\bfseries}{\thesubsubsection}{1em}{}
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Colors for the gantt chart
+
+
+\definecolor{training}{HTML}{C0E6F5}
+\definecolor{sample}{HTML}{F6D1C1}
+\definecolor{analysis}{HTML}{C1E6C8}
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% For nice colors:
+\hypersetup{
+    colorlinks=true,
+    linkcolor=darkolivegreen,
+    urlcolor=darkolivegreen,
+    citecolor=darkolivegreen,
+    hypertexnames=true
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Header and such:
+% Headings and Footers
+\usepackage{fancyhdr, lastpage}
+% Title Page Heading
+% Title Page Heading
+\fancypagestyle{plain}{%
+  \fancyfoot[C]{}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+  \fancyhead[L]{}
+  \fancyhead[C]{}
+  \fancyhead[R]{}
+  \fancyfoot[L]{}
+}
+
+% Fancy Headings
+\pagestyle{fancy}
+\fancyhead[R,L]{\textcolor{darkolivegreen}{G. Chahni}} % Author names in dark olive green
+\fancyhead[C]{\textcolor{darkolivegreen}{\textbf{\leftmark}}}
+\fancyfoot[C]{}
+\fancyhead[RO]{\textcolor{darkolivegreen}{Page \thepage \hspace{1pt} of \pageref*{LastPage}}}
+\renewcommand{\headrulewidth}{1pt} % Set thickness of header line
+\renewcommand{\footrulewidth}{0pt}
+
+% Make header line green
+\renewcommand{\headrule}{\color{darkolivegreen}\hrule width\headwidth height\headrulewidth \vskip-\headrulewidth}
+
+\setlength{\headheight}{5.49999pt}
+\addtolength{\topmargin}{-1.49999pt}
+
+\setlength\parindent{0pt}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+% !TeX program = texcount
+%TC:inc
+%TC:sum
+
+\title{\textbf{Fusion Technology Week:}\\Assessment Answers}
+\author{
+    Chahni, Georges\\
+    \texttt{\href{mailto:georges.chahni@postgrad.manchester.ac.uk}{georges.chahni@postgrad.manchester.ac.uk}}\\
+}
+\date{February 2026}
+
+\begin{document}
+
+
+
+\maketitle
+
+\linenumbers
+
+\section{Laser Technology}
+
+\subsection*{I} 
+\textcolor{darkolivegreen}{\textit{The Central Laser Facility is considering a new inertial fusion test facility. This laser is being designed to investigate technologies and challenges associated with laser fusion schemes. The remit is to deliver a total energy of 1 MJ as ultraviolet (UV) laser radiation to a target. The facility will be composed of 100 laser beamlines. Each beamline is composed of a master oscillator followed by a succession of amplifier stages operating in the infrared (IR) spectral region. The beam undergoing amplification has a square, top-hat profile. At each amplifier stage, the size of the beam must be adjusted to ensure its fluence remains below 5 J/cm2 , to avoid damage to optical components. Figure 1 shows the last two amplifier stages of each beamline – ”Pre-Amplifier 2” and ”Main amplifier” – with associated energy gains. The IR radiation at the output of the Main Amplifier is converted to UV by nonlinear crystals, with an IR–UV conversion efficiency of 50\%. Write a technical briefing \textbf{(in no more than 500 words)} that explains how much energy per pulse must be produced in the IR wavelength by the Pre-Amplifier and the Main Amplifier. Hence show what the minimum beam size in the Pre-Amplifier and the Main Amplifier must be to avoid the occurrence of laser-induced damage.}}
+
+
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.75\linewidth]{image.png}
+    \caption{Last two amplifier stages of each beamline, with associated energy gain values.}
+    \label{fig: ICF_beam_stages}
+\end{figure}
+
+\input{ICF_1}
+
+
+
+\clearpage
+\subsection*{II} 
+\textcolor{darkolivegreen}{An inertial fusion energy reactor is being designed to deliver a power of 1 GW to the grid. Figure 2 shows a schematic of such a reactor. The laser driver delivers 3 MJ (in the UV) to the target and each fusion event is expected to provide an energy yield of 200 MJ/shot. In your technical briefing \textbf{(in no more than 500 words)} explain and calculate the trade-off relationship existing between the target gain G and the efficiency \(\eta_d\) of the driver, and the trade-off between pulse repetition rate and output energy of the laser driver. 
+Assume the following: thermal efficiency, \(\eta_{th}\) = 45\%; T breeding blanket gain M = 1.11 and that 20\% of the power generated in the thermal cycle is recycled to power facility, the buildings, laser driver, target manufacture, tritium recovery etc.}
+
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.75\linewidth]{image2.png}
+    \caption{Schematic of IFE reactor delivering 1 GW power to the grid.}
+\end{figure}
+\FloatBarrier
+
+\input{ICF_2}
+
+
+
+
+
+\clearpage
+\section{Magnet Confinement}
+
+\subsection*{I}
+\textcolor{darkolivegreen}{Write a technical briefing (in no more than 1200 words) on a piece of technology of your choice. This must be associated with any aspect of magnetic or inertial fusion energy as needed by either the ITER project or the Central Laser Facility. Your (single) topic may include a subject delivered during the Fusion Technology week for example, plasma heating technology, superconducting magnets, first wall materials, lasers, tritium blanket or processing, target fabrication, etc). researching deeper into the area.}
+\input{Tungsten_monobloc}
+
+
+
+
+\clearpage
+\subsection*{II}
+\textcolor{darkolivegreen}{A tokamak fusion power plant with a 3 GW fusion power output (Pf us ) is being designed, with up to 6 T magnetic field strength available on axis. Using the set of formulae below, write a technical briefing \textbf{(in no more than 1000 words)} that gives estimates for the cost of constructing the power plant and the cost of generating electricity (in p/kWh).}
+
+\begin{equation}
+    \includegraphics[width=0.5\linewidth]{image3.png}
+\end{equation}
+ 
+\textcolor{darkolivegreen}{where p is the plasma pressure, B the magnetic field, V the plasma volume and R the major radius. }\\
+
+
+
+\textcolor{darkolivegreen}{You may find it useful to start by calculating the fusion power density, the plasma volume and hence the surface area of the main chamber vessel, which will yield a rough estimate for the plant cost. The cost of electricity can be estimated by making suitable assumptions for the yearly running cost, plant availability (fraction of the time the plant is generating electricity). It may be assumed that 400 MW of electricity produced is required to keep the whole power station running, out of which 200 MW is delivered to the plasma for auxiliary heating.}
+
+\input{MCF_2}
+
+
+
+\clearpage
+\subsection*{III}
+\textcolor{darkolivegreen}{Write a technical briefing \textbf{(in no more than 750 words)} how competitive the fusion electricity price is compared to other sources of energy, and how it may be improved, either through technological innovation and/or by optimisation the plan thermal cycle. You should consider the number of reactor startup and shutdowns, and the length of continuous operation. Outline the uncertainties associated with technological challenges to be overcome between now (2026) and the first commercial reactor to start operating. }
+
+
+
+
+
+\textcolor{darkolivegreen}{The introduction of renewables (wind, photovoltaics) has significantly changed the market dynamics, requiring more flexible generation. Thermal power generators are rated for a period of continuous operation (hours), however this is derated by the number of startups. Reducing the number of thermal cycles (startups and shutdowns) will significantly improve the system reliability, lifetime and reduce operating costs.}
+
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.75\linewidth]{image4.png}
+    \caption{Enter Caption}
+    \label{fig:placeholder}
+\end{figure}
+
+\textcolor{darkolivegreen}{Conceptually, a fusion plasma developing a high qsci can start up within 10−20 minutes and be extinguished in milli-seconds. In contrast, a steam based thermal plant takes a significant amount of time, about 9.5 hours, to be able to generate full load and about 6 hours before coming off load. Figures 3 and 4 show the utility-scale steam Rankine startup and shutdown time lines.}
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.75\linewidth]{image5.png}
+    \caption{Enter Caption}
+    \label{fig:placeholder}
+\end{figure}
+\FloatBarrier
+
+\textcolor{darkolivegreen}{The UK wholesale electricity market purchases electricity in 30 minute slots and it is up to the supplier to fulfil these requirements. If the supplier goes “offline” during this time period they are unable to fulfil the remaining commitment.}
+
+
+\input{MCF_3}
+
+
+
+%TC:ignore
+\bibliographystyle{ieeetr}
+  \bibliography{references}
+%TC:endignore
+
+\end{document}

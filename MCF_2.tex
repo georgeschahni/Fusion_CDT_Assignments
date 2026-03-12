@@ -1,0 +1,142 @@
+
+
+\section*{Background/ Context}
+
+
+
+
+
+
+\section*{Estimates/ Approximations}
+
+\subsection*{Scaling Law}
+
+All Magnetic Confinement Devices under design/ construction at the moment can be considered First of a Kind (FOAK), and so many of the technologies, supply chains and processes related to them have not achieved what is referred to as Economies of Scale, where the output of a product/ idea becomes increasingly efficient as more of it is produced, as the process of its production becomes better understood.\\
+
+
+\begin{table}[!htb]
+\caption{Rough cost and surface area estimates for major Tokamak projects \textcolor{red}{ADD CITATIONS}.}
+\label{tab: costs}
+\centering
+\begin{tabular}{l l l}\toprule   
+\textbf{Tokamak} & \textbf{Surface Area} & \textbf{Total Project Cost} \\\midrule
+ITER & 600 & 17 \\
+ARC & 143 & 3 \\
+ST40 & 6.3 & 0 \\
+DEMO & 1200 & 30 \\
+STEP & 284 & 20 \\ \bottomrule
+\end{tabular}
+\end{table}
+
+
+For this reason, it is difficult to estimate costs to be incurred in the development/ construction of new powerplants unless a wealth of data on costing, labour prices, commodity prices, manufacturing process maturity etc... is taken into account. During this exercise, a simple scaling law, based on the total surface area of a Tokamak's interior, will be used to estimate the cost of manufacturing a new torus. Table \ref{tab: costs} contains reference data on the total project prices of a few well-known Tokamak projects, as well as their internal surface areas.\\
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.65\linewidth]{Figures/shit.png}
+    \caption{Linear fit with a fixed y-intercept of 0 of the data seen in figure \ref{tab: costs}, illustrating a potential method for estimating future tokamak project costs with an order of magntiude via a simplified criterion. The y-intercept was fixed as it follows that a non-existent Tokamak has null construction costs (hopefully).}
+    \label{fig: cost_vs_surface_area}
+\end{figure}
+\FloatBarrier
+
+It is worth noting that STEP does appear to be an outlier, with comparable cost ranges to ITER and DEMO, but with a substantially smaller surface area. This is related to the fact that it is a relatively large spherical tokamak, where the \(\beta\) values are orders of magnitude larger than conventional toroidal designs, implying that the same surface area-cost scaling law may not hold.\\
+
+A more sophisticated approach would involve separate scaling law graphs for spherical tokamaks and conventional ones, while also incorporating Tokamak project price range distributions, rather than discrete estimates. 
+
+% While this estimate may be crude,
+
+\subsection*{Plant Availability}
+
+Assuming a steady state reactor, with refuelling cycles on similar par to fission power-plants, we can deduce that for every 12-18 months, 40 days of refuelling/ shutdown will be required (french pressurised water reactors utilize this style of cycle), giving us a rough availability of 88\% \cite{NuclearAssociation}.
+
+
+\subsection*{Yearly Running Costs}
+The yearly running costs of such a plant are difficult to estimate, but it can be assumed that they would be on the order of magnitude of a fraction of the plant construction costs. This will be assumed to be 10\% during this exercise, but more sophisticated financial modelling \textit{can} be done, incorporating estimates of running costs from similar sized electricity generation plants, and incorporating a premium multiplier for the high costs of fusion device materials, and a discount rate for the lack of externalities such as carbon dioxide tax.\\
+
+A further 5\% can then be added to account for the depreciation and amortization of the assets, and the "levelized cost" of building the plant.
+
+\section*{Technical Discussion}
+
+\subsection*{Surface Area}
+
+Given that \(P_f=3\) GW, \(B=6\) T, and \(\beta=0.05\), we can apply the below two equations to find the fusion power density to be:
+
+\begin{align}
+    p &= \dfrac{\beta B^2}{2\mu_0} \\
+    S_f &= \dfrac{1}{4\times10^5}\dfrac{\beta^2 B^4}{4\mu_0^2}
+\end{align}
+
+Using the following equation and solving for the Major Radius, we get:
+
+\begin{align}
+    V &\approx \dfrac{4\pi^2R^3}{9} \\
+    R = ^3\sqrt{\frac{9}{4} V \frac{1}{\pi^2}} = 8.124 \text{ m}
+\end{align}
+
+The surface area of a torus is given by the below equation, but taking the approximation that the minor radius \(r\approx R\) further simplifies it, giving us:
+
+\begin{align}
+    SA &= 2(\pi r)(\pi R) \\
+    SA &\approx 2\pi^2R^2 \approx 1302.6 \text{ m}^2
+\end{align}
+
+Using the fit from figure \ref{fig: cost_vs_surface_area}, we can approximate the novel reactors costs to be in the range of £35.75bn. It must be noted that this is very sensitive to the cost inputs in table \ref{tab: costs}, which are very crude estimates, meant to be within an order of magnitude of the true costs (which have yet to be determined for any of the assigned Tokamak projects, and are all estimates in themselves).\\
+
+
+\subsection*{Cost of Electricity}
+
+Applying the yearly running cost estimates from the prior section (15\%), we can calculate the running costs to be approximately £5bn.\\
+
+Assuming the plant runs on a Brayton cycle with 52\% efficiency, and subtracting a further 400 MW electric for running the plant, we find that the plant outputs 1.16 GW.\\
+
+
+Multiplying this through by an availability of 88\%, we can deduce that the average effective power output of the plant for a year is 1.021 GW. Across a year, this corresponds to \(8.95\times 10^9\) kWh. This corresponds to an electricity price of 55.9p/kWh, substantially more expensive than the current Ofgem electricity price cap (27.69p/kWh). \\
+
+This cost can be considered wholly uncompetitive, and electricity production under these assumptions would not be economically sensible. It is foreseeable that construction costs could scale more favourably, particularly given that the plant would be built following the development of ITER, meaning that lessons learned and partial standardisation could allow economies of scale to reduce capital costs substantially. However, capital expenditure is unlikely to be the primary driver of the high electricity price estimated here. Instead, a more rigorous evaluation of yearly operating costs is required, as these dominate the cost of electricity in this analysis. The assumed operating cost of 15\% was not derived from detailed data, but rather from a simple back-of-the-envelope estimate. As is often the case with large engineering projects, the critical factors lie in the details: relatively small changes in operational assumptions and cost margins can determine the difference between economic viability and a commercial disaster.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\section*{Conclusion}
+
+A surface area-based scaling law was used to estimate the cost of building a new Tokamak Device with a major radius of 8 m, at roughly £35bn. Estimates for the yearly running costs, including depreciation and amortisation of the plant were made, and it was shown that the resulting cost of electricity of the plant would come out at 55.9p/kWh, about double the current Ofgem pricecap. This was in lieue of optimistic considerations of the usage of a highly efficient Brayton Cycle, as well as a plant availability of 88\%. \\
+
+The need for more sophisticated modelling was highlighted, with rigorous, data-driven estimates of fusion plant operating costs.\\
+
+
+\textbf{Word Count (excluding figures, captions, and references):} <1000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
